@@ -32,7 +32,7 @@ An educational native **Android (Java)** mobile application for encrypting, decr
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/mahmoud20040/Encrypto-Android.git
+   git clone https://github.com/mahmoud-m-anwer/Encrypto-Android.git
    ```
 2. Open the project folder in **Android Studio**.
 3. Sync Gradle and run the app on an Android emulator or physical device (Android 8.1+ / API 27+).
