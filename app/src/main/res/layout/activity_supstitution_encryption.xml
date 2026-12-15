@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background5">
+
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="47dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="9dp"
+        android:text="     Encryption and decryption"
+        android:textColor="#FAFAFA"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textView4"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="17dp"
+        android:text="Enter the character to replace:"
+
+        android:textColor="#FAFAFA"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textView4"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="169dp"
+        android:text="Enter the new character:"
+
+        android:textColor="#FAFAFA"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/newCharEditText"
+        android:layout_width="365dp"
+        android:layout_height="82dp"
+        android:layout_below="@+id/textView"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="169dp"
+        android:background="@drawable/edit_text_background"
+        android:ems="10"
+        android:gravity="top|left"
+        android:hint="please Enter one character ..... "
+
+        android:inputType="textMultiLine"
+        android:padding="10dp"
+        android:textColor="@color/black" />
+
+    <EditText
+        android:id="@+id/charEditText"
+        android:layout_width="365dp"
+        android:layout_height="82dp"
+        android:layout_below="@+id/textView"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="28dp"
+        android:background="@drawable/edit_text_background"
+        android:ems="10"
+        android:gravity="top|left"
+        android:hint="please Enter one character ..... "
+
+        android:inputType="textMultiLine"
+        android:padding="10dp"
+        android:textColor="@color/black" />
+
+    <Button
+        android:id="@+id/encryptButton"
+        android:layout_width="206dp"
+        android:layout_height="50dp"
+        android:layout_below="@+id/newCharEditText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="36dp"
+        android:text="Encrypt"
+        android:background="@drawable/custom_button"
+        />
+
+    <EditText
+        android:id="@+id/outputEditText"
+        :layout_marginBottom="89dp"
+        android:layout_width="wrap_content"
+        android:layout_height="206dp"
+        android:layout_below="@+id/encryptButton"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="13dp"
+        android:layout_marginTop="45dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="42dp"
+        android:background="@drawable/edit_text_background"
+        android:gravity="top|left"
+        android:hint=" Input and output...."
+        android:padding="13dp"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="129dp"
+        android:layout_height="34dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="439dp"
+        android:layout_marginEnd="261dp"
+        android:layout_marginBottom="258dp"
+        android:text="Message"
+        android:textColor="#FAFAFA"
+        android:textSize="24sp" />
+
+
+</RelativeLayout>
