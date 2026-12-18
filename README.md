@@ -1,7 +1,7 @@
 # Encrypto — Android Cryptography App
 
 <p align="center">
-  <img src="docs/encrypto-banner.png" alt="Encrypto Logo" width="240" />
+  <img src="docs/encrypto-screens.jpg" alt="Encrypto Android Screens" width="760" />
 </p>
 
 An educational native **Android (Java)** mobile application for encrypting, decrypting, and cryptanalyzing classical ciphers in real time.
